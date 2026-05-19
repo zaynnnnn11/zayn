@@ -1,0 +1,4 @@
+interface:
+  display_name: "乙烯节能减排圆桌"
+  short_description: "乙烯蒸汽裂解装置节能减排诊断、路线图与风险复核圆桌"
+  default_prompt: "Use $ethylene-decarbonization-framework to diagnose energy-saving and decarbonization opportunities for an ethylene steam-cracking plant."
